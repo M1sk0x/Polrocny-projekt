@@ -181,49 +181,45 @@ body {
 }
 
 .vybavenie-sekcia {
-    padding: 80px 20px;
+    padding: 70px 20px;
     text-align: center;
     background-color: var(--bg-black);
 }
 
 .vybavenie-sekcia h2 {
-    font-size: 36px;
-    margin-bottom: 50px;
+    font-size: 32px;
+    margin-bottom: 40px;
     color: var(--text-white);
-    letter-spacing: 1px;
 }
 
 .vybavenie-grid {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    flex-wrap: wrap;
-    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 900px;
     margin: 0 auto;
 }
 
-.vybavenie-veci {
-    background-color: #1a1a1a;
-    border: 1px solid #252525;
-    padding: 40px 30px;
-    width: 350px;
-    border-radius: 0px;
+.vybavenie-item {
+    background-color: #181818;
+    border: 1px solid #262626;
+    border-radius: 0;
+    padding: 25px;
     text-align: left;
-    transition: border-color 0.3s ease;
+    transition: transform 0.2s ease;
 }
 
-.vybavenie-veci:hover {
-    transform: translateY(-4px);
+.vybavenie-item:hover {
+    transform: translateY(-3px);
 }
 
-.vybavenie-veci h3 {
-    font-size: 20px;
+.vybavenie-item h3 {
+    font-size: 18px;
     color: var(--gold-accent);
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
-.vybavenie-veci p {
+.vybavenie-item p {
     font-size: 14px;
-    color: #bbb;
-    line-height: 1.5;
+    color: #ffffff;
 }
