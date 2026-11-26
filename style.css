@@ -194,7 +194,6 @@ body {
 
 .vybavenie-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(260px, 1fr));
     gap: 20px;
     max-width: 900px;
     margin: 0 auto;
@@ -265,4 +264,16 @@ body {
 .trener-item p {
     font-size: 14px;
     color: #ccc;
+} 
+
+.Mena-trenerov {
+ font-family: fantasy;
+ color: var(--gold-accent);
+}
+
+.treneri-nazov {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:var(--gold-accent);
+    outline: whitesmoke;
+    text-align: center;
 }
