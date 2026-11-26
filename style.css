@@ -223,3 +223,46 @@ body {
     font-size: 14px;
     color: #ffffff;
 }
+
+.treneri-sekcia {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #161616;
+}
+
+.treneri-sekcia h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: var(--text-white);
+}
+
+.treneri-grid {
+    display: grid;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.trener-item {
+    background-color: #1e1e1e;
+    border: 1px solid #262626;
+    border-radius: 0;
+    padding: 25px;
+    text-align: left;
+    transition: transform 0.2s ease;
+}
+
+.trener-item:hover {
+    transform: translateY(-3px);
+}
+
+.trener-item h3 {
+    font-size: 18px;
+    color: var(--gold-accent);
+    margin-bottom: 10px;
+}
+
+.trener-item p {
+    font-size: 14px;
+    color: #ccc;
+}
