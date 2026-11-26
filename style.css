@@ -225,17 +225,19 @@ body {
 
 .treneri-sekcia {
     padding: 70px 20px;
-    text-align: center;
     background-color: #161616;
 }
 
-.treneri-sekcia h2 {
+.treneri-nazov {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: 32px;
-    margin-bottom: 40px;
-    color: var(--text-white);
+    color: var(--gold-accent);
+    text-align: left;
+    max-width: 900px;
+    margin: 0 auto 35px auto;
 }
 
-.treneri-grid {
+.treneri-riadky {
     display: grid;
     gap: 20px;
     max-width: 900px;
@@ -255,25 +257,14 @@ body {
     transform: translateY(-3px);
 }
 
-.trener-item h3 {
-    font-size: 18px;
+.Mena-trenerov {
+    font-family: fantasy;
+    font-size: 22px;
     color: var(--gold-accent);
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
 .trener-item p {
     font-size: 14px;
     color: #ccc;
-} 
-
-.Mena-trenerov {
- font-family: fantasy;
- color: var(--gold-accent);
-}
-
-.treneri-nazov {
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    color:var(--gold-accent);
-    outline: whitesmoke;
-    text-align: center;
 }
