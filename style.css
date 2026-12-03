@@ -245,3 +245,24 @@ body {
     font-size: 14px;
     color: #ccc;
 }
+
+.rozvrh-sekcia {
+    padding: 70px 20px;
+    background-color: #161616;
+}
+
+.otvaracie-hodiny p {
+    font-size: 14px;
+    color: #ccc;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+
+.rozvrh-sekcia h3 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 32px;
+    color: var(--gold-accent);
+    text-align: left;
+    max-width: 900px;
+    margin: 0 auto 35px auto;
+}
+
